@@ -1,0 +1,4 @@
+../Src/timebase_min.c:15:6:delay	24	static
+../Src/timebase_min.c:25:10:get_tick	4	static,ignoring_inline_asm
+../Src/timebase_min.c:32:13:tick_increment	4	static
+../Src/timebase_min.c:53:6:SysTick_Handler	8	static

@@ -1,0 +1,37 @@
+22:17:59 **** Incremental Build of configuration Debug for project 10_final_project_factory_app ****
+make -j20 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DNUCLEO_F446RE -DSTM32F446xx -c -I../Inc -I"V:/INNOVATION/2025/chipHeaders/CMSIS/Device/ST/STM32F4xx/Include" -I"V:/INNOVATION/2025/chipHeaders/CMSIS/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:15:9: warning: implicit declaration of function 'fpu_enable' [-Wimplicit-function-declaration]
+   15 |         fpu_enable();
+      |         ^~~~~~~~~~
+../Src/main.c:22:17: warning: implicit declaration of function 'delay' [-Wimplicit-function-declaration]
+   22 |                 delay(1000);
+      |                 ^~~~~
+In file included from ../Inc/main.h:18,
+                 from ../Src/main.c:1:
+../Inc/uart.h: At top level:
+../Inc/uart.h:13:13: warning: 'debug' declared 'static' but never defined [-Wunused-function]
+   13 | static void debug(int ch);
+      |             ^~~~~
+../Inc/uart.h:14:17: warning: 'compute_uart_baud' declared 'static' but never defined [-Wunused-function]
+   14 | static uint16_t compute_uart_baud(uint32_t perip_clk, uint32_t baud);
+      |                 ^~~~~~~~~~~~~~~~~
+In file included from ../Inc/main.h:19:
+../Inc/timebase.h:28:13: warning: 'tick_increment' declared 'static' but never defined [-Wunused-function]
+   28 | static void tick_increment(void);
+      |             ^~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "10_final_project_factory_app.elf" @"objects.list"   -mcpu=cortex-m4 -T"V:\INNOVATION\2025\Bootloader_Course\10_final_project_factory_app\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="10_final_project_factory_app.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 10_final_project_factory_app.elf
+ 
+arm-none-eabi-size  10_final_project_factory_app.elf 
+arm-none-eabi-objdump -h -S 10_final_project_factory_app.elf  > "10_final_project_factory_app.list"
+   text	   data	    bss	    dec	    hex	filename
+   4256	     92	   1908	   6256	   1870	10_final_project_factory_app.elf
+Finished building: default.size.stdout
+ 
+Finished building: 10_final_project_factory_app.list
+ 
+
+22:18:00 Build Finished. 0 errors, 5 warnings. (took 496ms)
+

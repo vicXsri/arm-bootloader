@@ -1,0 +1,20 @@
+22:26:17 **** Incremental Build of configuration Debug for project 11_final_project_uart_bootloader ****
+make -j20 all 
+arm-none-eabi-gcc -o "11_final_project_uart_bootloader.elf" @"objects.list"   -mcpu=cortex-m4 -T"V:\INNOVATION\2025\Bootloader_Course\11_final_project_uart_bootloader\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="11_final_project_uart_bootloader.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 11_final_project_uart_bootloader.elf
+ 
+arm-none-eabi-size  11_final_project_uart_bootloader.elf 
+arm-none-eabi-objdump -h -S 11_final_project_uart_bootloader.elf  > "11_final_project_uart_bootloader.list"
+   text	   data	    bss	    dec	    hex	filename
+   5048	     92	   1908	   7048	   1b88	11_final_project_uart_bootloader.elf
+Finished building: default.size.stdout
+ 
+Finished building: 11_final_project_uart_bootloader.list
+ 
+22:26:22 **** Incremental Build of configuration Debug for project 11_final_project_uart_bootloader ****
+make -j20 all 
+arm-none-eabi-size  11_final_project_uart_bootloader.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5048	     92	   1908	   7048	   1b88	11_final_project_uart_bootloader.elf
+Finished building: default.size.stdout
+ 

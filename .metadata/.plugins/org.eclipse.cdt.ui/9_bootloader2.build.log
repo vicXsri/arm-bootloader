@@ -1,0 +1,10 @@
+18:58:34 **** Incremental Build of configuration Debug for project 9_bootloader2 ****
+make -j20 all 
+arm-none-eabi-size  9_bootloader2.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4424	    128	   1908	   6460	   193c	9_bootloader2.elf
+Finished building: default.size.stdout
+ 
+
+18:58:34 Build Finished. 0 errors, 0 warnings. (took 140ms)
+

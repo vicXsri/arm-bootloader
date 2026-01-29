@@ -1,0 +1,2 @@
+../Src/uart_min.c:12:5:__io_putchar	1
+../Src/uart_min.c:39:13:debug	2

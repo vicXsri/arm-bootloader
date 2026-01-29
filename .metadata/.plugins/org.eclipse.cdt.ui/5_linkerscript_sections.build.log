@@ -1,0 +1,10 @@
+19:52:41 **** Incremental Build of configuration Debug for project 5_linkerscript_sections ****
+make -j20 all 
+arm-none-eabi-size  5_linkerscript_sections.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1364	      0	   1632	   2996	    bb4	5_linkerscript_sections.elf
+Finished building: default.size.stdout
+ 
+
+19:52:41 Build Finished. 0 errors, 0 warnings. (took 149ms)
+

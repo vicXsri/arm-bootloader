@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;2_systemDriver_UART/Inc/uart&apos; to &apos;uart.h&apos;" description="Rename resource &apos;uart&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Inc/uart" name="uart.h" stamp="1743447434315" updateReferences="true"/>
+</session>

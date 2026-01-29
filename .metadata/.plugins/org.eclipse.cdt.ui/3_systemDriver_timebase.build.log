@@ -1,0 +1,16 @@
+13:28:36 **** Incremental Build of configuration Debug for project 3_systemDriver_timebase ****
+make -j20 all 
+arm-none-eabi-gcc -o "3_systemDriver_timebase.elf" @"objects.list"   -mcpu=cortex-m4 -T"V:\INNOVATION\2025\Bootloader_Course\3_systemDriver_timebase\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="3_systemDriver_timebase.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 3_systemDriver_timebase.elf
+ 
+arm-none-eabi-size  3_systemDriver_timebase.elf 
+arm-none-eabi-objdump -h -S 3_systemDriver_timebase.elf  > "3_systemDriver_timebase.list"
+   text	   data	    bss	    dec	    hex	filename
+   3964	     92	   1908	   5964	   174c	3_systemDriver_timebase.elf
+Finished building: default.size.stdout
+ 
+Finished building: 3_systemDriver_timebase.list
+ 
+
+13:28:36 Build Finished. 0 errors, 0 warnings. (took 289ms)
+

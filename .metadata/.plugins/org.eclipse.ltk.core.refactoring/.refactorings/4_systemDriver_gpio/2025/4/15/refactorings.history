@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;3_systemDriver_timebase/Src/timebse.c&apos; to &apos;timebase.c&apos;" description="Rename resource &apos;timebse.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Src/timebse.c" name="timebase.c" stamp="1744189897193" updateReferences="true"/>
+</session>

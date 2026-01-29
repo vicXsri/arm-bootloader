@@ -1,0 +1,10 @@
+18:08:29 **** Incremental Build of configuration Debug for project 8_bootloader1_app ****
+make -j20 all 
+arm-none-eabi-size  8_bootloader1_app.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4148	     92	   1908	   6148	   1804	8_bootloader1_app.elf
+Finished building: default.size.stdout
+ 
+
+18:08:29 Build Finished. 0 errors, 0 warnings. (took 147ms)
+
